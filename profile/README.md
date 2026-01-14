@@ -1,12 +1,17 @@
-## Hi there 👋
 
-<!--
+## Training Projects Organization 👋
+This organization is dedicated to training projects created for learning and practice.
 
-**Here are some ideas to get you started:**
+**About**:
+- Hosts experimental and practice repositories.
 
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+- Used to explore new technologies, languages, and tools.
+
+- Suitable for prototypes, code exercises, and small demo projects.
+
+**Purpose:**
+- Improve skills through hands-on coding.
+
+- Keep all learning projects in one place.
+
+- Track personal progress over time.
